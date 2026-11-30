@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "buyInsPaid": 10,
  "buyIn": 1500,
  "pool": 15000,
@@ -482,12 +482,115 @@
     "pts": 225
    },
    "playerDailyFile": "players-w5.json"
+  },
+  {
+   "n": 6,
+   "start": "2026-11-23",
+   "end": "2026-11-29",
+   "month": "2026-11",
+   "scores": {
+    "yessae": 686,
+    "mohit_khatri": 973,
+    "addy77": 1242,
+    "daddygiannis": 1356,
+    "tarunsajnani": 711,
+    "anirudh1525": 1375,
+    "akhil24": 1217,
+    "nagic89": 1068,
+    "mannan7": 1334,
+    "process0910": 1518
+   },
+   "against": {
+    "yessae": 973,
+    "mohit_khatri": 686,
+    "addy77": 1356,
+    "daddygiannis": 1242,
+    "tarunsajnani": 1375,
+    "anirudh1525": 711,
+    "akhil24": 1068,
+    "nagic89": 1217,
+    "mannan7": 1518,
+    "process0910": 1334
+   },
+   "results": {
+    "yessae": "L",
+    "mohit_khatri": "W",
+    "addy77": "L",
+    "daddygiannis": "W",
+    "tarunsajnani": "L",
+    "anirudh1525": "W",
+    "akhil24": "W",
+    "nagic89": "L",
+    "mannan7": "L",
+    "process0910": "W"
+   },
+   "highScore": {
+    "team": "process0910",
+    "pts": 1518
+   },
+   "heartbreaker": {
+    "team": "mannan7",
+    "pts": 1334
+   },
+   "luckyEscape": {
+    "team": "mohit_khatri",
+    "pts": 973
+   },
+   "blowout": {
+    "team": "anirudh1525",
+    "margin": 664
+   },
+   "nailbiter": {
+    "teams": [
+     "daddygiannis",
+     "addy77"
+    ],
+    "margin": 114
+   },
+   "prizePaid": false,
+   "bench": {
+    "tarunsajnani": 207,
+    "yessae": 140,
+    "akhil24": 78,
+    "daddygiannis": 60,
+    "addy77": 57,
+    "mohit_khatri": 47,
+    "process0910": 25,
+    "anirudh1525": 6,
+    "mannan7": 0,
+    "nagic89": 0
+   },
+   "benchBlunder": {
+    "team": "tarunsajnani",
+    "pts": 207
+   },
+   "playerDailyFile": "players-w6.json"
   }
  ],
  "months": [
   {
    "key": "2026-11",
-   "label": "November"
+   "label": "November",
+   "winner": {
+    "team": "process0910",
+    "pts": 8253
+   },
+   "prizePaid": false,
+   "extras": {
+    "tdHunter": {
+     "team": "addy77",
+     "count": 7
+    },
+    "badBoy": {
+     "team": "mannan7",
+     "pts": 49
+    },
+    "waiverWizard": {
+     "team": "yessae",
+     "player": "Darius Acuff",
+     "pts": 628
+    }
+   }
   },
   {
    "key": "2026-12",
