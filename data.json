@@ -547,7 +547,7 @@
     ],
     "margin": 114
    },
-   "prizePaid": false,
+   "prizePaid": true,
    "bench": {
     "tarunsajnani": 207,
     "yessae": 140,
@@ -575,7 +575,7 @@
     "team": "process0910",
     "pts": 8253
    },
-   "prizePaid": false,
+   "prizePaid": true,
    "extras": {
     "tdHunter": {
      "team": "addy77",
