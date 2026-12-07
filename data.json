@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "buyInsPaid": 10,
  "buyIn": 1500,
  "pool": 15000,
@@ -491,7 +491,7 @@
    "scores": {
     "yessae": 686,
     "mohit_khatri": 973,
-    "addy77": 1242,
+    "addy77": 1243,
     "daddygiannis": 1356,
     "tarunsajnani": 711,
     "anirudh1525": 1375,
@@ -504,7 +504,7 @@
     "yessae": 973,
     "mohit_khatri": 686,
     "addy77": 1356,
-    "daddygiannis": 1242,
+    "daddygiannis": 1243,
     "tarunsajnani": 1375,
     "anirudh1525": 711,
     "akhil24": 1068,
@@ -545,7 +545,7 @@
      "daddygiannis",
      "addy77"
     ],
-    "margin": 114
+    "margin": 113
    },
    "prizePaid": true,
    "bench": {
@@ -564,7 +564,93 @@
     "team": "tarunsajnani",
     "pts": 207
    },
-   "playerDailyFile": "players-w6.json"
+   "playerDailyFile": "players-w6.json",
+   "corrections": [
+    "Dec 7: Fantrax stat correction — Addy77 1,242 → 1,243 (Nail-biter margin now 113). No award changes."
+   ]
+  },
+  {
+   "n": 7,
+   "start": "2026-11-30",
+   "end": "2026-12-06",
+   "month": "2026-12",
+   "scores": {
+    "nagic89": 1195,
+    "addy77": 1106,
+    "anirudh1525": 1056,
+    "mohit_khatri": 882,
+    "daddygiannis": 1029,
+    "yessae": 578,
+    "mannan7": 1287,
+    "akhil24": 1031,
+    "process0910": 1106,
+    "tarunsajnani": 686
+   },
+   "against": {
+    "nagic89": 1106,
+    "addy77": 1195,
+    "anirudh1525": 882,
+    "mohit_khatri": 1056,
+    "daddygiannis": 578,
+    "yessae": 1029,
+    "mannan7": 1031,
+    "akhil24": 1287,
+    "process0910": 686,
+    "tarunsajnani": 1106
+   },
+   "results": {
+    "nagic89": "W",
+    "addy77": "L",
+    "anirudh1525": "W",
+    "mohit_khatri": "L",
+    "daddygiannis": "W",
+    "yessae": "L",
+    "mannan7": "W",
+    "akhil24": "L",
+    "process0910": "W",
+    "tarunsajnani": "L"
+   },
+   "highScore": {
+    "team": "mannan7",
+    "pts": 1287
+   },
+   "heartbreaker": {
+    "team": "addy77",
+    "pts": 1106
+   },
+   "luckyEscape": {
+    "team": "daddygiannis",
+    "pts": 1029
+   },
+   "blowout": {
+    "team": "daddygiannis",
+    "margin": 451
+   },
+   "nailbiter": {
+    "teams": [
+     "nagic89",
+     "addy77"
+    ],
+    "margin": 89
+   },
+   "prizePaid": true,
+   "bench": {
+    "tarunsajnani": 201,
+    "yessae": 154,
+    "daddygiannis": 85,
+    "process0910": 35,
+    "akhil24": 0,
+    "anirudh1525": 0,
+    "addy77": 0,
+    "mohit_khatri": 0,
+    "mannan7": 0,
+    "nagic89": 0
+   },
+   "benchBlunder": {
+    "team": "tarunsajnani",
+    "pts": 201
+   },
+   "playerDailyFile": "players-w7.json"
   }
  ],
  "months": [
