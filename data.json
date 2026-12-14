@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "buyInsPaid": 10,
  "buyIn": 1500,
  "pool": 15000,
@@ -651,6 +651,90 @@
     "pts": 201
    },
    "playerDailyFile": "players-w7.json"
+  },
+  {
+   "n": 8,
+   "start": "2026-12-07",
+   "end": "2026-12-13",
+   "month": "2026-12",
+   "scores": {
+    "yessae": 553,
+    "anirudh1525": 788,
+    "daddygiannis": 819,
+    "nagic89": 813,
+    "mohit_khatri": 796,
+    "process0910": 882,
+    "addy77": 573,
+    "mannan7": 1192,
+    "tarunsajnani": 767,
+    "akhil24": 793
+   },
+   "against": {
+    "yessae": 788,
+    "anirudh1525": 553,
+    "daddygiannis": 813,
+    "nagic89": 819,
+    "mohit_khatri": 882,
+    "process0910": 796,
+    "addy77": 1192,
+    "mannan7": 573,
+    "tarunsajnani": 793,
+    "akhil24": 767
+   },
+   "results": {
+    "yessae": "L",
+    "anirudh1525": "W",
+    "daddygiannis": "W",
+    "nagic89": "L",
+    "mohit_khatri": "L",
+    "process0910": "W",
+    "addy77": "L",
+    "mannan7": "W",
+    "tarunsajnani": "L",
+    "akhil24": "W"
+   },
+   "highScore": {
+    "team": "mannan7",
+    "pts": 1192
+   },
+   "heartbreaker": {
+    "team": "nagic89",
+    "pts": 813
+   },
+   "luckyEscape": {
+    "team": "anirudh1525",
+    "pts": 788
+   },
+   "blowout": {
+    "team": "mannan7",
+    "margin": 619
+   },
+   "nailbiter": {
+    "teams": [
+     "daddygiannis",
+     "nagic89"
+    ],
+    "margin": 6
+   },
+   "prizePaid": false,
+   "bench": {
+    "yessae": 112,
+    "daddygiannis": 97,
+    "mohit_khatri": 60,
+    "process0910": 45,
+    "nagic89": 35,
+    "mannan7": 8,
+    "akhil24": 0,
+    "anirudh1525": 0,
+    "addy77": 0,
+    "tarunsajnani": 0
+   },
+   "benchBlunder": {
+    "team": "yessae",
+    "pts": 112
+   },
+   "playerDailyFile": "players-w8.json",
+   "note": "NBA Cup week: no league games on Dec 9 or Dec 11."
   }
  ],
  "months": [
