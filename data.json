@@ -716,7 +716,7 @@
     ],
     "margin": 6
    },
-   "prizePaid": false,
+   "prizePaid": true,
    "bench": {
     "yessae": 112,
     "daddygiannis": 97,
