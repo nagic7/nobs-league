@@ -1,0 +1,818 @@
+{
+ "yessae": {
+  "12-14": {
+   "A": {
+    "anthony-black": 53,
+    "naz-reid": 12,
+    "lauri-markkanen": 27,
+    "walker-kessler": 54
+   },
+   "B": {}
+  },
+  "12-15": {
+   "A": {
+    "donovan-mitchell": 45,
+    "christian-braun": 15
+   },
+   "B": {}
+  },
+  "12-16": {
+   "A": {
+    "anthony-black": 12,
+    "donovan-mitchell": 30,
+    "naz-reid": 14,
+    "lauri-markkanen": 9,
+    "rj-barrett": 15,
+    "walker-kessler": 36,
+    "darius-acuff": 18
+   },
+   "B": {
+    "tyrese-haliburton": 28
+   }
+  },
+  "12-17": {
+   "A": {
+    "christian-braun": 18
+   },
+   "B": {}
+  },
+  "12-18": {
+   "A": {
+    "anthony-black": 32,
+    "donovan-mitchell": 32,
+    "naz-reid": 31,
+    "lauri-markkanen": 25,
+    "rj-barrett": 33,
+    "walker-kessler": 36,
+    "darius-acuff": 34
+   },
+   "B": {
+    "payton-pritchard": 31
+   }
+  },
+  "12-19": {
+   "A": {
+    "anthony-black": 15,
+    "naz-reid": 48,
+    "walker-kessler": 39,
+    "christian-braun": 22
+   },
+   "B": {}
+  },
+  "12-20": {
+   "A": {
+    "donovan-mitchell": 41,
+    "lauri-markkanen": 32,
+    "rj-barrett": 32,
+    "darius-acuff": 53
+   },
+   "B": {
+    "paul-reed": 12,
+    "payton-pritchard": 18
+   }
+  }
+ },
+ "Akhil24": {
+  "12-14": {
+   "A": {
+    "jonathan-kuminga": 2,
+    "rudy-gobert": 36,
+    "desmond-bane": 32,
+    "miles-bridges": 29,
+    "vj-edgecombe": 14,
+    "kevin-durant": 32,
+    "cedric-coward": 72
+   },
+   "B": {
+    "jaren-jackson": 18
+   }
+  },
+  "12-15": {
+   "A": {
+    "jamal-murray": 26,
+    "stephon-castle": 57,
+    "aaron-gordon": 25
+   },
+   "B": {}
+  },
+  "12-16": {
+   "A": {
+    "jonathan-kuminga": 22,
+    "rudy-gobert": 18,
+    "desmond-bane": 27,
+    "miles-bridges": 19,
+    "jaren-jackson": 27,
+    "zach-lavine": 24,
+    "stephon-castle": 43,
+    "kevin-durant": 29,
+    "luka-doncic": 41,
+    "cedric-coward": 47
+   },
+   "B": {}
+  },
+  "12-17": {
+   "A": {
+    "kelly-oubre-jr": 7,
+    "jamal-murray": 59,
+    "vj-edgecombe": 41
+   },
+   "B": {}
+  },
+  "12-18": {
+   "A": {
+    "rudy-gobert": 26,
+    "devin-vassell": 17,
+    "desmond-bane": 23,
+    "miles-bridges": 32,
+    "jaren-jackson": 19,
+    "zach-lavine": 26,
+    "stephon-castle": 42,
+    "kevin-durant": 28,
+    "luka-doncic": 70,
+    "cedric-coward": 10
+   },
+   "B": {
+    "jonathan-kuminga": 30
+   }
+  },
+  "12-19": {
+   "A": {
+    "desmond-bane": 27,
+    "jamal-murray": 58,
+    "grayson-allen": 27
+   },
+   "B": {}
+  },
+  "12-20": {
+   "A": {
+    "miles-bridges": 33,
+    "john-collins": 31,
+    "jaren-jackson": 21,
+    "zach-lavine": 32,
+    "stephon-castle": 37,
+    "kevin-durant": 29,
+    "cedric-coward": 39
+   },
+   "B": {}
+  }
+ },
+ "Anirudh1525": {
+  "12-14": {
+   "A": {
+    "josh-hart": 22,
+    "nickeil-alexander-walker": 23,
+    "amen-thompson": 65,
+    "immanuel-quickley": 15,
+    "dyson-daniels": 51,
+    "jalen-smith": 12
+   },
+   "B": {}
+  },
+  "12-15": {
+   "A": {
+    "devin-vassell": 20,
+    "donovan-clingan": 30
+   },
+   "B": {}
+  },
+  "12-16": {
+   "A": {
+    "josh-hart": 27,
+    "jalen-suggs": 17,
+    "jayson-tatum": 53,
+    "darius-garland": 26,
+    "trey-murphy": 23,
+    "amen-thompson": 22,
+    "domantas-sabonis": 19,
+    "immanuel-quickley": 21,
+    "jalen-smith": 28
+   },
+   "B": {}
+  },
+  "12-17": {
+   "A": {
+    "nickeil-alexander-walker": 41,
+    "donovan-clingan": 39,
+    "dyson-daniels": 60
+   },
+   "B": {}
+  },
+  "12-18": {
+   "A": {
+    "josh-hart": 28,
+    "jalen-suggs": 70,
+    "jayson-tatum": 69,
+    "darius-garland": 34,
+    "trey-murphy": 25,
+    "amen-thompson": 31,
+    "domantas-sabonis": 62,
+    "immanuel-quickley": 40,
+    "jalen-smith": 23
+   },
+   "B": {}
+  },
+  "12-19": {
+   "A": {
+    "jalen-suggs": 28,
+    "nickeil-alexander-walker": 36,
+    "donovan-clingan": 24,
+    "quentin-grimes": 43,
+    "dyson-daniels": 46
+   },
+   "B": {}
+  },
+  "12-20": {
+   "A": {
+    "jayson-tatum": 49,
+    "darius-garland": 42,
+    "trey-murphy": 31,
+    "nickeil-alexander-walker": 21,
+    "amen-thompson": 1,
+    "precious-achiuwa": 8,
+    "domantas-sabonis": 48,
+    "immanuel-quickley": 35,
+    "dyson-daniels": 33,
+    "khaman-maluach": 16
+   },
+   "B": {}
+  }
+ },
+ "Addy77": {
+  "12-14": {
+   "A": {
+    "aaron-wiggins": 20,
+    "anthony-davis": 44,
+    "alex-sarr": 34,
+    "ryan-rollins": 39,
+    "ausar-thompson": 43,
+    "daniss-jenkins": 25,
+    "lebron-james": 32
+   },
+   "B": {}
+  },
+  "12-15": {
+   "A": {
+    "nikola-jokic": 33
+   },
+   "B": {}
+  },
+  "12-16": {
+   "A": {
+    "fred-vanvleet": 32,
+    "anthony-davis": 65,
+    "alex-sarr": 11,
+    "ryan-rollins": 30,
+    "daniss-jenkins": 27,
+    "ausar-thompson": 37
+   },
+   "B": {
+    "dylan-harper": 32
+   }
+  },
+  "12-17": {
+   "A": {
+    "aaron-wiggins": 1,
+    "jaylen-brown": 4,
+    "nikola-jokic": 59,
+    "lebron-james": 46
+   },
+   "B": {}
+  },
+  "12-18": {
+   "A": {
+    "isaiah-hartenstein": 29,
+    "fred-vanvleet": 35,
+    "alex-sarr": 31,
+    "ryan-rollins": 32,
+    "daniss-jenkins": 23,
+    "ausar-thompson": 43
+   },
+   "B": {
+    "dylan-harper": 36
+   }
+  },
+  "12-19": {
+   "A": {
+    "jrue-holiday": 25,
+    "nikola-jokic": 27
+   },
+   "B": {}
+  },
+  "12-20": {
+   "A": {
+    "isaiah-hartenstein": 42,
+    "fred-vanvleet": 28,
+    "anthony-davis": 57,
+    "alex-sarr": 26,
+    "ryan-rollins": 51,
+    "daniss-jenkins": 34,
+    "ausar-thompson": 29
+   },
+   "B": {
+    "dylan-harper": 28
+   }
+  }
+ },
+ "DaddyGiannis": {
+  "12-14": {
+   "A": {
+    "matas-buzelis": 21,
+    "coby-white": 27,
+    "tre-jones": 28,
+    "ayo-dosunmu": 26,
+    "keyonte-george": 42,
+    "ace-bailey": 28,
+    "pj-washington": 26,
+    "bam-adebayo": 48,
+    "giannis-antetokounmpo": 67
+   },
+   "B": {
+    "isaiah-joe": 34
+   }
+  },
+  "12-15": {
+   "A": {},
+   "B": {}
+  },
+  "12-16": {
+   "A": {
+    "coby-white": 29,
+    "alperen-sengun": 42,
+    "tre-jones": 41,
+    "ayo-dosunmu": 55,
+    "ajay-mitchell": 23,
+    "mikel-brown": 22,
+    "keyonte-george": 14,
+    "ace-bailey": 13,
+    "bam-adebayo": 42,
+    "giannis-antetokounmpo": 49
+   },
+   "B": {
+    "matas-buzelis": 35,
+    "charles-bassey": 13
+   }
+  },
+  "12-17": {
+   "A": {
+    "andrew-nembhard": 31
+   },
+   "B": {}
+  },
+  "12-18": {
+   "A": {
+    "alperen-sengun": 48,
+    "tre-jones": 32,
+    "ayo-dosunmu": 32,
+    "ajay-mitchell": 25,
+    "keyonte-george": 13,
+    "goga-bitadze": 33,
+    "ace-bailey": 32,
+    "bam-adebayo": 36,
+    "giannis-antetokounmpo": 63
+   },
+   "B": {
+    "isaiah-joe": 14,
+    "mikel-brown": 26
+   }
+  },
+  "12-19": {
+   "A": {
+    "coby-white": 39,
+    "tre-jones": 35,
+    "goga-bitadze": 22
+   },
+   "B": {}
+  },
+  "12-20": {
+   "A": {
+    "alperen-sengun": 58,
+    "isaiah-joe": 6,
+    "mikel-brown": 36,
+    "keyonte-george": 52,
+    "ace-bailey": 32,
+    "andrew-nembhard": 42,
+    "bam-adebayo": 62,
+    "giannis-antetokounmpo": 81
+   },
+   "B": {}
+  }
+ },
+ "Mohit_Khatri": {
+  "12-14": {
+   "A": {
+    "jabari-smith": 30,
+    "stephen-curry": 56,
+    "onyeka-okongwu": 33,
+    "jalen-brunson": 21,
+    "sandro-mamukelashvili": 13,
+    "brayden-burries": 36,
+    "lamelo-ball": 42,
+    "joel-embiid": 47,
+    "dillon-brooks": 18,
+    "derik-queen": 32
+   },
+   "B": {}
+  },
+  "12-15": {
+   "A": {
+    "ja-morant": 34,
+    "deni-avdija": 35,
+    "victor-wembanyama": 58
+   },
+   "B": {}
+  },
+  "12-16": {
+   "A": {
+    "jabari-smith": 36,
+    "jalen-brunson": 46,
+    "sandro-mamukelashvili": 6,
+    "brayden-burries": 36,
+    "lamelo-ball": 52,
+    "dillon-brooks": 31,
+    "victor-wembanyama": 75,
+    "derik-queen": 18
+   },
+   "B": {}
+  },
+  "12-17": {
+   "A": {
+    "onyeka-okongwu": 39,
+    "joel-embiid": 40,
+    "ja-morant": 56,
+    "deni-avdija": 37
+   },
+   "B": {}
+  },
+  "12-18": {
+   "A": {
+    "jabari-smith": 23,
+    "stephen-curry": 38,
+    "jalen-brunson": 25,
+    "sandro-mamukelashvili": 6,
+    "brayden-burries": 36,
+    "lamelo-ball": 41,
+    "dillon-brooks": 20,
+    "victor-wembanyama": 63,
+    "derik-queen": 12
+   },
+   "B": {}
+  },
+  "12-19": {
+   "A": {
+    "onyeka-okongwu": 21,
+    "sandro-mamukelashvili": 13,
+    "ja-morant": 51,
+    "deni-avdija": 35
+   },
+   "B": {}
+  },
+  "12-20": {
+   "A": {
+    "jabari-smith": 13,
+    "stephen-curry": 44,
+    "onyeka-okongwu": 58,
+    "devin-vassell": 44,
+    "brayden-burries": 16,
+    "victor-wembanyama": 49,
+    "derik-queen": 13
+   },
+   "B": {}
+  }
+ },
+ "Mannan7": {
+  "12-14": {
+   "A": {
+    "scottie-barnes": 48,
+    "brandon-miller": 37,
+    "julius-randle": 33,
+    "daniel-gafford": 49,
+    "bones-hyland": 41,
+    "jaden-mcdaniels": 51,
+    "trae-young": 30,
+    "cam-spencer": 25,
+    "jeremiah-fears": 22,
+    "davion-mitchell": 37
+   },
+   "B": {}
+  },
+  "12-15": {
+   "A": {
+    "cameron-johnson": 24,
+    "peyton-watson": 7,
+    "evan-mobley": 28,
+    "scoot-henderson": 13
+   },
+   "B": {}
+  },
+  "12-16": {
+   "A": {
+    "pascal-siakam": 24,
+    "scottie-barnes": 22,
+    "brandon-miller": 46,
+    "evan-mobley": 49,
+    "julius-randle": 41,
+    "daniel-gafford": 25,
+    "ivica-zubac": 18,
+    "jaden-mcdaniels": 33,
+    "trae-young": 39,
+    "davion-mitchell": 47
+   },
+   "B": {
+    "cam-spencer": 48,
+    "jeremiah-fears": 25
+   }
+  },
+  "12-17": {
+   "A": {
+    "pascal-siakam": 18,
+    "cameron-johnson": 17,
+    "aaron-nesmith": 28,
+    "daniel-gafford": 35,
+    "ivica-zubac": 37,
+    "obi-toppin": 7
+   },
+   "B": {}
+  },
+  "12-18": {
+   "A": {
+    "neemias-queta": 17,
+    "evan-mobley": 15,
+    "brandon-miller": 17,
+    "julius-randle": 32,
+    "jaden-mcdaniels": 55,
+    "trae-young": 31,
+    "cam-spencer": 41,
+    "jeremiah-fears": 15
+   },
+   "B": {}
+  },
+  "12-19": {
+   "A": {
+    "nicolas-claxton": 11,
+    "brandon-miller": 20,
+    "daniel-gafford": 13,
+    "isaac-okoro": -2
+   },
+   "B": {}
+  },
+  "12-20": {
+   "A": {
+    "pascal-siakam": 32,
+    "collin-murray-boyles": 59,
+    "evan-mobley": 15,
+    "julius-randle": 29,
+    "ivica-zubac": 45,
+    "trae-young": 33,
+    "cam-spencer": 20,
+    "jeremiah-fears": 7,
+    "davion-mitchell": 29
+   },
+   "B": {}
+  }
+ },
+ "nagic89": {
+  "12-14": {
+   "A": {
+    "josh-giddey": 34,
+    "derrick-white": 44,
+    "og-anunoby": 28,
+    "paul-george": 17,
+    "cooper-flagg": 74,
+    "yaxel-lendeborg": 20,
+    "tyler-herro": 11,
+    "kelel-ware": 27,
+    "dejounte-murray": 9,
+    "moussa-diabate": 39
+   },
+   "B": {}
+  },
+  "12-15": {
+   "A": {
+    "jarrett-allen": 36,
+    "jakobi-gillespie": 2
+   },
+   "B": {}
+  },
+  "12-16": {
+   "A": {
+    "josh-giddey": 35,
+    "og-anunoby": 35,
+    "cooper-flagg": 81,
+    "yaxel-lendeborg": 18,
+    "tyler-herro": 9,
+    "kelel-ware": 21,
+    "moussa-diabate": 31,
+    "aday-mara": 60
+   },
+   "B": {
+    "jarrett-allen": 33,
+    "dejounte-murray": 10
+   }
+  },
+  "12-17": {
+   "A": {
+    "cooper-flagg": 55
+   },
+   "B": {}
+  },
+  "12-18": {
+   "A": {
+    "josh-giddey": 46,
+    "tobias-harris": 28,
+    "derrick-white": 39,
+    "og-anunoby": 9,
+    "paul-george": 37,
+    "jarrett-allen": 26,
+    "yaxel-lendeborg": 13,
+    "moussa-diabate": 10,
+    "aday-mara": 13
+   },
+   "B": {
+    "kelel-ware": 40,
+    "dejounte-murray": 13
+   }
+  },
+  "12-19": {
+   "A": {
+    "josh-giddey": 8,
+    "cooper-flagg": 88,
+    "moussa-diabate": 30
+   },
+   "B": {}
+  },
+  "12-20": {
+   "A": {
+    "derrick-white": 31,
+    "paul-george": 40,
+    "jarrett-allen": 29,
+    "yaxel-lendeborg": 46,
+    "kelel-ware": 36,
+    "dejounte-murray": 29,
+    "aday-mara": 36
+   },
+   "B": {}
+  }
+ },
+ "Process0910": {
+  "12-14": {
+   "A": {
+    "karl-anthony-towns": 36,
+    "austin-reaves": 48,
+    "michael-porter": 15,
+    "aj-dybantsa": 20,
+    "tyrese-maxey": 22,
+    "jusuf-nurkic": 28,
+    "jakob-poeltl": 8,
+    "wendell-carter": 10,
+    "devin-booker": 38,
+    "brandin-podziemski": 9
+   },
+   "B": {
+    "danny-wolf": 1,
+    "darryn-peterson": 6
+   }
+  },
+  "12-15": {
+   "A": {
+    "toumani-camara": 10,
+    "james-harden": 38
+   },
+   "B": {}
+  },
+  "12-16": {
+   "A": {
+    "karl-anthony-towns": 33,
+    "austin-reaves": 55,
+    "michael-porter": 25,
+    "aj-dybantsa": 26,
+    "james-harden": 51,
+    "jusuf-nurkic": 15,
+    "jakob-poeltl": 35,
+    "wendell-carter": 18,
+    "devin-booker": 53,
+    "brandin-podziemski": 44
+   },
+   "B": {
+    "baylor-scheierman": 24
+   }
+  },
+  "12-17": {
+   "A": {
+    "toumani-camara": 23,
+    "tyrese-maxey": 41,
+    "kingston-flemings": 30
+   },
+   "B": {}
+  },
+  "12-18": {
+   "A": {
+    "karl-anthony-towns": 48,
+    "austin-reaves": 67,
+    "michael-porter": 35,
+    "matas-buzelis": 17,
+    "aj-dybantsa": 22,
+    "james-harden": 41,
+    "jusuf-nurkic": 35,
+    "jakob-poeltl": 17,
+    "devin-booker": 42,
+    "brandin-podziemski": 21
+   },
+   "B": {}
+  },
+  "12-19": {
+   "A": {
+    "austin-reaves": 41,
+    "matas-buzelis": 28,
+    "toumani-camara": 33,
+    "wendell-carter": 10,
+    "kingston-flemings": 24
+   },
+   "B": {}
+  },
+  "12-20": {
+   "A": {
+    "michael-porter": 33,
+    "aj-dybantsa": 32,
+    "james-harden": 40,
+    "jusuf-nurkic": 22,
+    "jared-mccain": 30,
+    "devin-booker": 56,
+    "kingston-flemings": 35,
+    "tari-eason": 26,
+    "brandin-podziemski": 26
+   },
+   "B": {}
+  }
+ },
+ "tarunsajnani": {
+  "12-14": {
+   "A": {
+    "klay-thompson": 26,
+    "duncan-robinson": 12,
+    "mikal-bridges": 40,
+    "saddiq-bey": 10,
+    "dayron-sharpe": 25,
+    "zion-williamson": 34,
+    "kyshawn-george": 19
+   },
+   "B": {}
+  },
+  "12-15": {
+   "A": {},
+   "B": {}
+  },
+  "12-16": {
+   "A": {
+    "rui-hachimura": 8,
+    "jalen-green": 28,
+    "mikal-bridges": 3,
+    "dayron-sharpe": 44,
+    "shai-gilgeous-alexander": 36,
+    "zion-williamson": 35,
+    "kyrie-irving": 9,
+    "kyshawn-george": 14,
+    "brandon-ingram": 10
+   },
+   "B": {
+    "klay-thompson": 13,
+    "jalen-duren": 24
+   }
+  },
+  "12-17": {
+   "A": {},
+   "B": {}
+  },
+  "12-18": {
+   "A": {
+    "klay-thompson": 20,
+    "jalen-green": 42,
+    "mikal-bridges": 34,
+    "dayron-sharpe": 36,
+    "shai-gilgeous-alexander": 29,
+    "zion-williamson": 24,
+    "kyshawn-george": 40,
+    "brandon-ingram": 15
+   },
+   "B": {}
+  },
+  "12-19": {
+   "A": {
+    "rui-hachimura": 11
+   },
+   "B": {}
+  },
+  "12-20": {
+   "A": {
+    "klay-thompson": 18,
+    "kyle-kuzma": 8,
+    "jalen-green": 27,
+    "dayron-sharpe": 21,
+    "shai-gilgeous-alexander": 59,
+    "zion-williamson": 27,
+    "kyshawn-george": 16,
+    "brandon-ingram": 34
+   },
+   "B": {}
+  }
+ }
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "buyInsPaid": 10,
  "buyIn": 1500,
  "pool": 15000,
@@ -658,27 +658,27 @@
    "end": "2026-12-13",
    "month": "2026-12",
    "scores": {
-    "yessae": 553,
+    "yessae": 555,
     "anirudh1525": 788,
     "daddygiannis": 819,
     "nagic89": 813,
-    "mohit_khatri": 796,
+    "mohit_khatri": 795,
     "process0910": 882,
     "addy77": 573,
     "mannan7": 1192,
     "tarunsajnani": 767,
-    "akhil24": 793
+    "akhil24": 792
    },
    "against": {
     "yessae": 788,
-    "anirudh1525": 553,
+    "anirudh1525": 555,
     "daddygiannis": 813,
     "nagic89": 819,
     "mohit_khatri": 882,
-    "process0910": 796,
+    "process0910": 795,
     "addy77": 1192,
     "mannan7": 573,
-    "tarunsajnani": 793,
+    "tarunsajnani": 792,
     "akhil24": 767
    },
    "results": {
@@ -734,7 +734,93 @@
     "pts": 112
    },
    "playerDailyFile": "players-w8.json",
-   "note": "NBA Cup week: no league games on Dec 9 or Dec 11."
+   "note": "NBA Cup week: no league games on Dec 9 or Dec 11.",
+   "corrections": [
+    "Dec 22: Fantrax stat corrections — yessae 553 → 555, Akhil24 793 → 792, Mohit_Khatri 796 → 795. No award changes."
+   ]
+  },
+  {
+   "n": 9,
+   "start": "2026-12-14",
+   "end": "2026-12-20",
+   "month": "2026-12",
+   "scores": {
+    "nagic89": 1280,
+    "yessae": 863,
+    "akhil24": 1356,
+    "mohit_khatri": 1548,
+    "mannan7": 1465,
+    "daddygiannis": 1453,
+    "process0910": 1512,
+    "anirudh1525": 1457,
+    "tarunsajnani": 814,
+    "addy77": 1094
+   },
+   "against": {
+    "nagic89": 863,
+    "yessae": 1280,
+    "akhil24": 1548,
+    "mohit_khatri": 1356,
+    "mannan7": 1453,
+    "daddygiannis": 1465,
+    "process0910": 1457,
+    "anirudh1525": 1512,
+    "tarunsajnani": 1094,
+    "addy77": 814
+   },
+   "results": {
+    "nagic89": "W",
+    "yessae": "L",
+    "akhil24": "L",
+    "mohit_khatri": "W",
+    "mannan7": "W",
+    "daddygiannis": "L",
+    "process0910": "W",
+    "anirudh1525": "L",
+    "tarunsajnani": "L",
+    "addy77": "W"
+   },
+   "highScore": {
+    "team": "mohit_khatri",
+    "pts": 1548
+   },
+   "heartbreaker": {
+    "team": "anirudh1525",
+    "pts": 1457
+   },
+   "luckyEscape": {
+    "team": "addy77",
+    "pts": 1094
+   },
+   "blowout": {
+    "team": "nagic89",
+    "margin": 417
+   },
+   "nailbiter": {
+    "teams": [
+     "mannan7",
+     "daddygiannis"
+    ],
+    "margin": 12
+   },
+   "prizePaid": false,
+   "bench": {
+    "addy77": 96,
+    "yessae": 89,
+    "nagic89": 87,
+    "daddygiannis": 83,
+    "akhil24": 38,
+    "tarunsajnani": 34,
+    "mannan7": 33,
+    "process0910": 9,
+    "anirudh1525": 0,
+    "mohit_khatri": 0
+   },
+   "benchBlunder": {
+    "team": "addy77",
+    "pts": 96
+   },
+   "playerDailyFile": "players-w9.json"
   }
  ],
  "months": [
@@ -785,6 +871,17 @@
   "tradeOfTheYear": null,
   "stealOfDraft": null
  },
- "christmasRanks": null,
+ "christmasRanks": {
+  "process0910": 1,
+  "mannan7": 2,
+  "daddygiannis": 3,
+  "anirudh1525": 4,
+  "mohit_khatri": 5,
+  "addy77": 6,
+  "nagic89": 7,
+  "akhil24": 8,
+  "yessae": 9,
+  "tarunsajnani": 10
+ },
  "season": {}
 }
