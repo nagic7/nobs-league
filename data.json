@@ -803,7 +803,7 @@
     ],
     "margin": 12
    },
-   "prizePaid": false,
+   "prizePaid": true,
    "bench": {
     "addy77": 96,
     "yessae": 89,
