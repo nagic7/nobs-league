@@ -889,7 +889,7 @@
     ],
     "margin": 77
    },
-   "prizePaid": false,
+   "prizePaid": true,
    "bench": {
     "addy77": 247,
     "yessae": 158,
@@ -941,7 +941,7 @@
     "team": "mannan7",
     "pts": 5493
    },
-   "prizePaid": false,
+   "prizePaid": true,
    "extras": {
     "tdHunter": {
      "team": "addy77",
